@@ -1,83 +1,139 @@
-# Kavya S — Portfolio
+# 🌐 Personal Portfolio
+A modern and responsive personal portfolio website built to showcase my skills, projects, certifications, and professional journey as a **Software Test Engineer** with expertise in **Java, Selenium, TestNG, Manual Testing, Automation Testing, and AI-powered development tools**.
 
-Premium modern responsive portfolio built with React, Vite, Tailwind CSS, Framer Motion, and Lucide React.
+## 🚀 Live Demo
+🔗 **Portfolio:** https://sq-portfolio.netlify.app/
 
-## Tech Stack
+---
 
-- React 19 + Vite
-- Tailwind CSS v4
-- Framer Motion
-- Lucide React
+## 📌 About
+This portfolio serves as my online professional profile where recruiters and fellow developers can learn more about me, explore my projects, view my certifications, and get in touch.
 
-## Getting Started
+The website is designed with a clean UI, smooth navigation, and a responsive layout for desktop, tablet, and mobile devices.
+
+---
+
+## ✨ Features
+* Responsive Design
+* Modern User Interface
+* About Me Section
+* Skills Showcase
+* Project Portfolio
+* Certifications
+* Resume Download
+* Contact Section
+* Smooth Navigation
+* Fast Performance
+
+---
+
+## 🛠️ Tech Stack
+### Frontend
+* HTML5
+* CSS3
+* JavaScript
+* React.js
+* Vite
+
+### Tools
+* Git
+* GitHub
+* Netlify
+* VS Code
+
+---
+
+## 📂 Project Structure
+```text
+Portfolio/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   └── App.jsx
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+Clone the repository
+
+```bash
+git clone https://github.com/your-username/portfolio.git
+```
+
+Go to the project folder
+
+```bash
+cd portfolio
+```
+
+Install dependencies
 
 ```bash
 npm install
+```
+
+Run the development server
+
+```bash
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-## Build for Production
+Build for production
 
 ```bash
 npm run build
-npm run preview
 ```
 
-## Customize
+---
 
-- **Content**: Edit `src/data/portfolio.js`
-- **Resume**: Replace `public/Kavya_S resume.pdf` with your updated resume PDF
-- **Styling**: Global styles in `src/index.css`
+## 💼 Skills
+* Manual Testing
+* Automation Testing
+* Java
+* Selenium WebDriver
+* TestNG
+* Maven
+* SQL
+* HTML
+* CSS
+* JavaScript
+* React
+* Git & GitHub
+* Cursor AI
+* AI Tools for Software Testing
 
-## Contact form (EmailJS)
+---
 
-Credentials live in `.env` (see `.env.example`):
+## 📜 Certifications
+This portfolio includes my professional certifications, technical learning achievements, and continuous learning journey in software testing and AI technologies.
 
-```bash
-VITE_EMAILJS_SERVICE_ID=service_j6dqu89
-VITE_EMAILJS_TEMPLATE_ID=template_v75w856
-VITE_EMAILJS_PUBLIC_KEY=your_full_public_key
-```
+---
 
-In your [EmailJS template](https://dashboard.emailjs.com), use variables: `{{from_name}}`, `{{from_email}}`, `{{message}}` (or `{{name}}`, `{{email}}`, `{{message}}`).
+## 📬 Contact
+Feel free to connect with me for collaboration, opportunities, or discussions related to Software Testing and Automation.
 
-Set the template **To Email** to `skavyasenthil2002@gmail.com`. Restart `npm start` after changing `.env`.
+* LinkedIn: https://www.linkedin.com/in/kavyaa2002/
+* Portfolio: https://sq-portfolio.netlify.app/
 
-## Project Structure
+---
 
-```
-src/
-├── components/
-│   ├── layout/       # Navbar, Footer
-│   ├── sections/     # Page sections
-│   └── ui/           # Reusable UI components
-├── data/
-│   └── portfolio.js  # All portfolio content
-├── App.jsx
-└── main.jsx
-```
+## 🤝 Contributing
+Suggestions and feedback are always welcome. Feel free to fork the repository, open an issue, or submit a pull request.
 
-## Deploy
+---
 
-### Netlify / similar
+## 📄 License
+This project is open source and available under the MIT License.
 
-| Setting | Value |
-|--------|--------|
-| Build command | `npm run build` |
-| Publish directory | `dist` |
+---
 
-This repo includes `netlify.toml` with these settings preconfigured.
-
-### Vercel
-
-Connect the repo — `vercel.json` sets the same build output automatically.
-
-### Environment variables (production)
-
-Add these in your hosting dashboard so the contact form works:
-
-- `VITE_EMAILJS_SERVICE_ID`
-- `VITE_EMAILJS_TEMPLATE_ID`
-- `VITE_EMAILJS_PUBLIC_KEY`
+⭐ If you found this project helpful, please consider giving it a star on GitHub.
